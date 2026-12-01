@@ -10,27 +10,24 @@
     />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
+    <meta name="theme-color" content="#b2d8ed" />
+    <script src="desktop.js" defer></script>
   </head>
-  <body>
+  <body class="inner-page page-posts">
     <div class="site">
-      <header class="topbar">
-        <p class="brand"><a href="index.html">aron panicker</a></p>
-        <nav aria-label="primary">
-          <ul class="nav">
-            <li><a href="about.html">about</a></li>
-            <li>
-              <a class="active" href="posts.html" aria-current="page">posts</a>
-            </li>
-            <li><a href="links.html">links</a></li>
-            <li><a href="cv.html">cv</a></li>
-            <li><a href="projects.html">projects</a></li>
-            <li><a href="uses.html">things i use</a></li>
-          </ul>
-        </nav>
-      </header>
-      <main class="content">
-        <section class="card">
-          <h1>all posts</h1>
+      <a class="skip-link" href="#main">skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">a<span>.</span></span><span>aron's desktop<span class="brand-subtitle">a personal place on the internet</span></span></a>
+      <p class="topbar-location">from Kerala, at home in Linz</p>
+      <nav class="desktop-nav" aria-label="primary"><ul class="nav"><li><a href="about.html"><img class="desktop-icon" src="assets/icons/about.svg" width="32" height="32" alt="" /><span>about me</span></a></li><li><a href="photos.html"><img class="desktop-icon" src="assets/icons/camera.svg" width="32" height="32" alt="" /><span>photos</span></a></li><li><a href="posts.html" aria-current="page"><img class="desktop-icon" src="assets/icons/folder.svg" width="32" height="32" alt="" /><span>posts</span></a></li><li><a href="uses.html"><img class="desktop-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" /><span>things i use</span></a></li><li><a href="projects.html"><img class="desktop-icon" src="assets/icons/code.svg" width="32" height="32" alt="" /><span>projects</span></a></li><li><a href="links.html"><img class="desktop-icon" src="assets/icons/globe.svg" width="32" height="32" alt="" /><span>links</span></a></li><li><a href="cv.html"><img class="desktop-icon" src="assets/icons/document.svg" width="32" height="32" alt="" /><span>CV</span></a></li></ul></nav>
+    </header>
+      <main id="main" class="content" tabindex="-1">
+        <div class="workspace-window">
+          <div class="window-titlebar"><span class="window-name"><img class="ui-icon" src="assets/icons/folder.svg" width="32" height="32" alt="" /><span class="window-filename">posts.txt</span></span><a class="window-button window-close" href="index.html" aria-label="Return to desktop">×</a></div>
+          <div class="window-toolbar"><span>desktop / all posts</span><a href="index.html">back to desktop</a></div>
+          <div class="window-document"><section class="card">
+          <h1>things worth keeping<span class="heading-dot">.</span></h1>
+          <p class="page-intro">films, books, recipes, and notes from the places in between.</p>
           <div class="block post-browser">
             <fieldset class="post-filters">
               <legend>filter posts</legend>
@@ -86,67 +83,71 @@
             <ul class="post-list">
               <li data-category="movie">
                 <span class="post-kind">movie</span>
-                <a href="movie-the-green-ray.html">the green ray</a>
+                <a href="movie-the-green-ray.html">The Green Ray</a>
               </li>
               <li data-category="movie">
                 <span class="post-kind">movie</span>
-                <a href="movie-cmon-cmon.html">c'mon c'mon</a>
+                <a href="movie-cmon-cmon.html">C'mon C'mon</a>
               </li>
               <li data-category="movie">
                 <span class="post-kind">movie</span>
                 <a href="movie-sore-a-wife-from-the-future.html"
-                  >sore: a wife from the future</a
+                  >Sore: A Wife from the Future</a
                 >
               </li>
               <li data-category="movie">
                 <span class="post-kind">movie</span>
                 <a href="movie-falling-in-love-like-in-movies.html"
-                  >falling in love like in movies</a
+                  >Falling in Love Like in Movies</a
                 >
               </li>
               <li data-category="movie">
                 <span class="post-kind">movie</span>
-                <a href="movie-no-other-choice.html">no other choice</a>
+                <a href="movie-no-other-choice.html">No Other Choice</a>
               </li>
               <li data-category="movie">
                 <span class="post-kind">movie</span>
                 <a href="movie-how-to-make-millions-before-grandma-dies.html"
-                  >how to make millions before grandma dies</a
+                  >How to Make Millions Before Grandma Dies</a
                 >
               </li>
               <li data-category="movie">
                 <span class="post-kind">movie</span>
-                <a href="movie-perfect-days.html">perfect days</a>
+                <a href="movie-perfect-days.html">Perfect Days</a>
               </li>
               <li data-category="movie">
                 <span class="post-kind">movie</span>
-                <a href="movie-marty-supreme.html">marty supreme</a>
+                <a href="movie-marty-supreme.html">Marty Supreme</a>
               </li>
               <li data-category="movie">
                 <span class="post-kind">movie</span>
-                <a href="movie-crime-101.html">crime 101</a>
+                <a href="movie-crime-101.html">Crime 101</a>
               </li>
               <li data-category="movie">
                 <span class="post-kind">movie</span>
                 <a href="movie-the-shop-around-the-corner.html"
-                  >the shop around the corner</a
+                  >The Shop Around the Corner</a
                 >
               </li>
               <li data-category="movie">
                 <span class="post-kind">movie</span>
-                <a href="movie-moonrise-kingdom.html">moonrise kingdom</a>
+                <a href="movie-moonrise-kingdom.html">Moonrise Kingdom</a>
               </li>
               <li data-category="book">
                 <span class="post-kind">book</span>
-                <a href="book-fletch.html">fletch</a>
+                <a href="book-fletch.html">Fletch</a>
               </li>
               <li data-category="book">
                 <span class="post-kind">book</span>
-                <a href="book-ready-player-one.html">ready player one</a>
+                <a href="book-ready-player-one.html">Ready Player One</a>
               </li>
               <li data-category="blog">
                 <span class="post-kind">blog</span>
-                <a href="blog-travel-mallorca.html">travel notes: mallorca</a>
+                <a href="blog-travel-oktoberfest.html">travel notes: Oktoberfest, opening day</a>
+              </li>
+              <li data-category="blog">
+                <span class="post-kind">blog</span>
+                <a href="blog-travel-mallorca.html">travel notes: Mallorca</a>
               </li>
               <li data-category="recipe">
                 <span class="post-kind">recipe</span>
@@ -170,26 +171,29 @@
               </li>
             </ul>
           </div>
-        </section>
-        <footer class="footer">
-          <p class="micro-note">minimal by design. 1mb club mindset.</p>
-          <p class="micro-note">
-            inspired by
-            <a href="https://thorlaksson.com/" target="_blank" rel="noreferrer"
-              >kristófer reykjalín</a
-            >
-          </p>
-          <p>
-            <a
-              href="https://buymeacoffee.com/aronpanicker"
-              target="_blank"
-              rel="noreferrer"
-              >donate</a
-            >
-            | <a href="privacy.html">privacy</a> | <a href="now.html">now</a>
-          </p>
-        </footer>
+        </section></div>
+          <div class="document-status"><span>aron panicker</span><a href="now.html">life lately</a><a href="privacy.html">privacy</a></div>
+        </div>
       </main>
+      <footer class="taskbar">
+      <details class="start-menu">
+        <summary><span class="start-flower" aria-hidden="true">✳</span> start</summary>
+        <div class="start-panel">
+          <p class="start-name">aron panicker<span>make yourself at home.</span></p>
+          <nav aria-label="start menu">
+            <a href="index.html"><img class="ui-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" />desktop</a>
+            <a href="about.html"><img class="ui-icon" src="assets/icons/about.svg" width="32" height="32" alt="" />about me</a>
+            <a href="now.html"><img class="ui-icon" src="assets/icons/document.svg" width="32" height="32" alt="" />what i'm up to</a>
+            <a href="cv.html"><img class="ui-icon" src="assets/icons/document.svg" width="32" height="32" alt="" />CV</a>
+            <a href="mailto:panickeraron1@gmail.com"><img class="ui-icon" src="assets/icons/mail.svg" width="32" height="32" alt="" />say hello</a>
+          </nav>
+          <div class="start-bottom"><a href="privacy.html">privacy</a><a href="https://buymeacoffee.com/aronpanicker" target="_blank" rel="noreferrer">buy me a coffee</a></div>
+        </div>
+      </details>
+      <nav class="task-tabs" aria-label="open a page"><a class="task-tab" href="index.html"><img class="ui-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" /><span>desktop</span></a><a class="task-tab" href="photos.html"><img class="ui-icon" src="assets/icons/camera.svg" width="32" height="32" alt="" /><span>photos</span></a><a class="task-tab selected" href="posts.html" aria-current="page"><img class="ui-icon" src="assets/icons/folder.svg" width="32" height="32" alt="" /><span>posts</span></a></nav>
+      <span class="taskbar-message">a little corner of the internet.</span>
+      <div class="system-tray"><span class="tray-place">Linz, AT</span><time class="js-only" data-linz-clock aria-label="Current time in Linz"></time></div>
+    </footer>
     </div>
   </body>
 </html>

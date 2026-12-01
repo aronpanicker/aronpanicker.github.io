@@ -7,27 +7,23 @@
     <meta name="description" content="Chicken biriyani, with a tick-off ingredient list and the method I follow." />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
+    <meta name="theme-color" content="#b2d8ed" />
+    <script src="desktop.js" defer></script>
   </head>
-  <body>
+  <body class="inner-page page-recipe">
     <div class="site">
-      <header class="topbar">
-        <p class="brand"><a href="index.html">aron panicker</a></p>
-        <nav aria-label="primary">
-          <ul class="nav">
-            <li><a href="about.html">about</a></li>
-            <li>
-              <a class="active" href="posts.html" aria-current="page">posts</a>
-            </li>
-            <li><a href="links.html">links</a></li>
-            <li><a href="cv.html">cv</a></li>
-            <li><a href="projects.html">projects</a></li>
-            <li><a href="uses.html">things i use</a></li>
-          </ul>
-        </nav>
-      </header>
-      <main class="content">
-        <section class="card">
-          <p><a href="posts.html">&larr; all posts</a></p>
+      <a class="skip-link" href="#main">skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">a<span>.</span></span><span>aron's desktop<span class="brand-subtitle">a personal place on the internet</span></span></a>
+      <p class="topbar-location">from Kerala, at home in Linz</p>
+      <nav class="desktop-nav" aria-label="primary"><ul class="nav"><li><a href="about.html"><img class="desktop-icon" src="assets/icons/about.svg" width="32" height="32" alt="" /><span>about me</span></a></li><li><a href="photos.html"><img class="desktop-icon" src="assets/icons/camera.svg" width="32" height="32" alt="" /><span>photos</span></a></li><li><a href="posts.html" class="parent-active"><img class="desktop-icon" src="assets/icons/folder.svg" width="32" height="32" alt="" /><span>posts</span></a></li><li><a href="uses.html"><img class="desktop-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" /><span>things i use</span></a></li><li><a href="projects.html"><img class="desktop-icon" src="assets/icons/code.svg" width="32" height="32" alt="" /><span>projects</span></a></li><li><a href="links.html"><img class="desktop-icon" src="assets/icons/globe.svg" width="32" height="32" alt="" /><span>links</span></a></li><li><a href="cv.html"><img class="desktop-icon" src="assets/icons/document.svg" width="32" height="32" alt="" /><span>CV</span></a></li></ul></nav>
+    </header>
+      <main id="main" class="content" tabindex="-1">
+        <div class="workspace-window">
+          <div class="window-titlebar"><span class="window-name"><img class="ui-icon" src="assets/icons/food.svg" width="32" height="32" alt="" /><span class="window-filename">recipe-chicken-biriyani.txt</span></span><a class="window-button window-close" href="index.html" aria-label="Return to desktop">×</a></div>
+          <div class="window-toolbar"><span>desktop / chicken biriyani</span><a href="index.html">back to desktop</a></div>
+          <div class="window-document"><section class="card">
+          <p><a href="posts.html">all posts</a></p>
           <h1 class="detail-title">chicken biriyani</h1>
         </section>
         <section class="card">
@@ -268,26 +264,29 @@
               <li>Cover tightly and cook on very low heat for 10 to 15 minutes. Rest for 10 minutes before opening and gently mixing.</li>
             </ol>
           </div>
-        </section>
-        <footer class="footer">
-          <p class="micro-note">minimal by design. 1mb club mindset.</p>
-          <p class="micro-note">
-            inspired by
-            <a href="https://thorlaksson.com/" target="_blank" rel="noreferrer"
-              >kristófer reykjalín</a
-            >
-          </p>
-          <p>
-            <a
-              href="https://buymeacoffee.com/aronpanicker"
-              target="_blank"
-              rel="noreferrer"
-              >donate</a
-            >
-            | <a href="privacy.html">privacy</a> | <a href="now.html">now</a>
-          </p>
-        </footer>
+        </section></div>
+          <div class="document-status"><span>aron panicker</span><a href="now.html">life lately</a><a href="privacy.html">privacy</a></div>
+        </div>
       </main>
+      <footer class="taskbar">
+      <details class="start-menu">
+        <summary><span class="start-flower" aria-hidden="true">✳</span> start</summary>
+        <div class="start-panel">
+          <p class="start-name">aron panicker<span>make yourself at home.</span></p>
+          <nav aria-label="start menu">
+            <a href="index.html"><img class="ui-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" />desktop</a>
+            <a href="about.html"><img class="ui-icon" src="assets/icons/about.svg" width="32" height="32" alt="" />about me</a>
+            <a href="now.html"><img class="ui-icon" src="assets/icons/document.svg" width="32" height="32" alt="" />what i'm up to</a>
+            <a href="cv.html"><img class="ui-icon" src="assets/icons/document.svg" width="32" height="32" alt="" />CV</a>
+            <a href="mailto:panickeraron1@gmail.com"><img class="ui-icon" src="assets/icons/mail.svg" width="32" height="32" alt="" />say hello</a>
+          </nav>
+          <div class="start-bottom"><a href="privacy.html">privacy</a><a href="https://buymeacoffee.com/aronpanicker" target="_blank" rel="noreferrer">buy me a coffee</a></div>
+        </div>
+      </details>
+      <nav class="task-tabs" aria-label="open a page"><a class="task-tab" href="index.html"><img class="ui-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" /><span>desktop</span></a><a class="task-tab" href="photos.html"><img class="ui-icon" src="assets/icons/camera.svg" width="32" height="32" alt="" /><span>photos</span></a><a class="task-tab" href="posts.html"><img class="ui-icon" src="assets/icons/folder.svg" width="32" height="32" alt="" /><span>posts</span></a></nav>
+      <span class="taskbar-message">a little corner of the internet.</span>
+      <div class="system-tray"><span class="tray-place">Linz, AT</span><time class="js-only" data-linz-clock aria-label="Current time in Linz"></time></div>
+    </footer>
     </div>
   </body>
 </html>

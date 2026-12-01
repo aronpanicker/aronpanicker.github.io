@@ -6,41 +6,85 @@
     <title>about | aron panicker</title>
     <meta
       name="description"
-      content="About Aron Panicker, a QA engineer interested in software quality, privacy, and practical testing."
+      content="About Aron Panicker: from Kerala to Linz, with a love of photography, films, books, cooking, and travel. Studying AI and working in engineering."
     />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
+    <meta name="theme-color" content="#b2d8ed" />
+    <script src="desktop.js" defer></script>
   </head>
-  <body>
+  <body class="inner-page page-about">
     <div class="site">
-      <header class="topbar">
-        <p class="brand"><a href="index.html">aron panicker</a></p>
-        <nav aria-label="primary">
-          <ul class="nav">
-            <li>
-              <a class="active" href="about.html" aria-current="page">about</a>
-            </li>
-            <li><a href="posts.html">posts</a></li>
-            <li><a href="links.html">links</a></li>
-            <li><a href="cv.html">cv</a></li>
-            <li><a href="projects.html">projects</a></li>
-            <li><a href="uses.html">things i use</a></li>
-          </ul>
-        </nav>
-      </header>
-      <main class="content">
+      <a class="skip-link" href="#main">skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">a<span>.</span></span><span>aron's desktop<span class="brand-subtitle">a personal place on the internet</span></span></a>
+      <p class="topbar-location">from Kerala, at home in Linz</p>
+      <nav class="desktop-nav" aria-label="primary"><ul class="nav"><li><a href="about.html" aria-current="page"><img class="desktop-icon" src="assets/icons/about.svg" width="32" height="32" alt="" /><span>about me</span></a></li><li><a href="photos.html"><img class="desktop-icon" src="assets/icons/camera.svg" width="32" height="32" alt="" /><span>photos</span></a></li><li><a href="posts.html"><img class="desktop-icon" src="assets/icons/folder.svg" width="32" height="32" alt="" /><span>posts</span></a></li><li><a href="uses.html"><img class="desktop-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" /><span>things i use</span></a></li><li><a href="projects.html"><img class="desktop-icon" src="assets/icons/code.svg" width="32" height="32" alt="" /><span>projects</span></a></li><li><a href="links.html"><img class="desktop-icon" src="assets/icons/globe.svg" width="32" height="32" alt="" /><span>links</span></a></li><li><a href="cv.html"><img class="desktop-icon" src="assets/icons/document.svg" width="32" height="32" alt="" /><span>CV</span></a></li></ul></nav>
+    </header>
+      <main id="main" class="content" tabindex="-1">
+        <div class="workspace-window">
+          <div class="window-titlebar"><span class="window-name"><img class="ui-icon" src="assets/icons/about.svg" width="32" height="32" alt="" /><span class="window-filename">about.txt</span></span><a class="window-button window-close" href="index.html" aria-label="Return to desktop">×</a></div>
+          <div class="window-toolbar"><span>desktop / about me</span><a href="index.html">back to desktop</a></div>
+          <div class="window-document"><section class="card profile-intro" aria-labelledby="about-heading">
+          <div class="profile-card">
+            <div class="profile-tabs"><span>my profile</span><a href="photos.html">photos</a></div>
+            <p class="profile-name">aron<span>nice to meet you.</span></p>
+            <figure class="profile-picture">
+              <img src="assets/photos/aron-about-white-wall.jpg" width="1200" height="1200" alt="Aron, wearing glasses and resting his cheek on his hand" fetchpriority="high" />
+              <figcaption>Linz, Austria <span>he / him</span></figcaption>
+            </figure>
+            <a class="profile-message" href="mailto:panickeraron1@gmail.com"><img src="assets/icons/mail.svg" width="22" height="22" alt="" />send a message</a>
+          </div>
+          <div class="profile-copy">
+            <p class="eyebrow">the person behind the desktop</p>
+            <h1 id="about-heading">a little about me<span class="heading-dot">.</span></h1>
+            <div class="block">
+              <p>hi! i'm aron panicker.</p>
+              <p>
+                i'm from Kerala, India, and have been living in Linz, Austria,
+                since 2024. i moved here to study artificial intelligence at
+                Johannes Kepler University.
+              </p>
+            </div>
+            <div class="profile-status"><span>currently into</span><p>35mm film, train rides, and a good film to get lost in.</p></div>
+          </div>
+        </section>
         <section class="card">
-          <h1>about me</h1>
+          <h2>outside work and study</h2>
           <div class="block">
-            <p>hi! i'm aron panicker.</p>
-            <p>my pronouns are he/him/his.</p>
             <p>
-              i'm a software-quality engineer with a strong interest in digital
-              security, privacy, and well-crafted software.
+              i take photographs on both digital and film cameras, watch a lot
+              of films, and like having a book on the go. i'm also interested
+              in watches, cooking, and seeing more of Austria and the
+              rest of Europe by train.
             </p>
             <p>
-              this website is where i share practical testing notes, project
-              updates, recipes, and things i learn while building and debugging.
+              this site is a place for all of that: film notes, recipes,
+              travel, and things i learn along the way. the
+              <a href="now.html">now page</a> is a snapshot of what i'm up to.
+            </p>
+          </div>
+        </section>
+        <section class="card">
+          <h2>work &amp; study</h2>
+          <div class="block">
+            <p>
+              i'm an FSTD engineer at an aviation company in Austria, working
+              with flight simulation training devices. i also build automations
+              for everyday workflows and a retrieval-augmented generation (RAG)
+              system to help colleagues find answers in internal documents.
+            </p>
+            <p>
+              i have a background in mechanical engineering and software
+              quality assurance. that experience still shapes how i
+              approach engineering: understand the problem, build something
+              useful, and check that it works.
+            </p>
+            <p>
+              alongside my AI studies at JKU, i'm interested in privacy,
+              responsible technology, and how to tell whether an AI system is
+              actually useful. more about my experience is in my
+              <a href="cv.html">CV</a>.
             </p>
           </div>
         </section>
@@ -52,52 +96,55 @@
                 href="https://bsky.app/profile/aaaaaaron.bsky.social"
                 target="_blank"
                 rel="noreferrer"
-                >bluesky</a
+                >Bluesky</a
               >
               ~
               <a
                 href="https://www.linkedin.com/in/panickeraron"
                 target="_blank"
                 rel="noreferrer"
-                >linkedin</a
+                >LinkedIn</a
               >
               ~
               <a
                 href="https://vsco.co/aronpanicker/gallery"
                 target="_blank"
                 rel="noreferrer"
-                >vsco</a
+                >VSCO</a
               >
               ~
               <a
                 href="https://github.com/panickeraron"
                 target="_blank"
                 rel="noreferrer"
-                >github</a
+                >GitHub</a
               >
             </p>
-            <p>signal: <code>panicker.99</code></p>
+            <p>Signal: <code>panicker.99</code></p>
           </div>
-        </section>
-        <footer class="footer">
-          <p class="micro-note">minimal by design. 1mb club mindset.</p>
-          <p class="micro-note">
-            inspired by
-            <a href="https://thorlaksson.com/" target="_blank" rel="noreferrer"
-              >kristófer reykjalín</a
-            >
-          </p>
-          <p>
-            <a
-              href="https://buymeacoffee.com/aronpanicker"
-              target="_blank"
-              rel="noreferrer"
-              >donate</a
-            >
-            | <a href="privacy.html">privacy</a> | <a href="now.html">now</a>
-          </p>
-        </footer>
+        </section></div>
+          <div class="document-status"><span>aron panicker</span><a href="now.html">life lately</a><a href="privacy.html">privacy</a></div>
+        </div>
       </main>
+      <footer class="taskbar">
+      <details class="start-menu">
+        <summary><span class="start-flower" aria-hidden="true">✳</span> start</summary>
+        <div class="start-panel">
+          <p class="start-name">aron panicker<span>make yourself at home.</span></p>
+          <nav aria-label="start menu">
+            <a href="index.html"><img class="ui-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" />desktop</a>
+            <a href="about.html"><img class="ui-icon" src="assets/icons/about.svg" width="32" height="32" alt="" />about me</a>
+            <a href="now.html"><img class="ui-icon" src="assets/icons/document.svg" width="32" height="32" alt="" />what i'm up to</a>
+            <a href="cv.html"><img class="ui-icon" src="assets/icons/document.svg" width="32" height="32" alt="" />CV</a>
+            <a href="mailto:panickeraron1@gmail.com"><img class="ui-icon" src="assets/icons/mail.svg" width="32" height="32" alt="" />say hello</a>
+          </nav>
+          <div class="start-bottom"><a href="privacy.html">privacy</a><a href="https://buymeacoffee.com/aronpanicker" target="_blank" rel="noreferrer">buy me a coffee</a></div>
+        </div>
+      </details>
+      <nav class="task-tabs" aria-label="open a page"><a class="task-tab" href="index.html"><img class="ui-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" /><span>desktop</span></a><a class="task-tab" href="photos.html"><img class="ui-icon" src="assets/icons/camera.svg" width="32" height="32" alt="" /><span>photos</span></a><a class="task-tab" href="posts.html"><img class="ui-icon" src="assets/icons/folder.svg" width="32" height="32" alt="" /><span>posts</span></a></nav>
+      <span class="taskbar-message">a little corner of the internet.</span>
+      <div class="system-tray"><span class="tray-place">Linz, AT</span><time class="js-only" data-linz-clock aria-label="Current time in Linz"></time></div>
+    </footer>
     </div>
   </body>
 </html>
