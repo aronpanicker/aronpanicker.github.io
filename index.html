@@ -3,90 +3,103 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>aron panicker</title>
-    <meta name="description" content="aron panicker personal website." />
+    <meta name="theme-color" content="#b2d8ed" />
+    <title>aron panicker · a personal desktop</title>
+    <meta name="description" content="Photographs, films, books, recipes and little detours. Aron Panicker's personal desktop, from Kerala to Linz." />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="desktop.js" defer></script>
   </head>
-  <body>
+  <body class="desktop-home">
     <div class="site">
-      <header class="topbar">
-        <p class="brand">
-          <a href="index.html" aria-current="page">aron panicker</a>
-        </p>
-        <nav aria-label="primary">
-          <ul class="nav">
-            <li><a href="about.html">about</a></li>
-            <li><a href="posts.html">posts</a></li>
-            <li><a href="links.html">links</a></li>
-            <li><a href="cv.html">cv</a></li>
-            <li><a href="projects.html">projects</a></li>
-            <li><a href="uses.html">things i use</a></li>
-          </ul>
-        </nav>
-      </header>
-      <main class="content">
-        <section class="card">
-          <h1>hello</h1>
-          <div class="block">
-            <p>hi! i'm aron panicker. welcome to my site.</p>
-            <p>
-              i'm a qa engineer, runner, reader, and curious builder. this is
-              where i share things i find interesting, things others might find
-              useful, and updates from projects i keep improving.
-            </p>
-            <p>
-              <a
-                href="https://bsky.app/profile/aaaaaaron.bsky.social"
-                target="_blank"
-                rel="noreferrer"
-                >bluesky</a
-              >
-              ~
-              <a
-                href="https://www.linkedin.com/in/panickeraron"
-                target="_blank"
-                rel="noreferrer"
-                >linkedin</a
-              >
-              ~
-              <a
-                href="https://vsco.co/aronpanicker/gallery"
-                target="_blank"
-                rel="noreferrer"
-                >vsco</a
-              >
-              ~
-              <a
-                href="https://github.com/panickeraron"
-                target="_blank"
-                rel="noreferrer"
-                >github</a
-              >
-            </p>
-            <p>signal: <code>panicker.99</code></p>
-            <p>pronouns: he/him/his</p>
+      <a class="skip-link" href="#main">skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">a<span>.</span></span><span>aron's desktop<span class="brand-subtitle">a personal place on the internet</span></span></a>
+      <p class="topbar-location">from Kerala, at home in Linz</p>
+      <nav class="desktop-nav" aria-label="primary"><ul class="nav"><li><a href="about.html"><img class="desktop-icon" src="assets/icons/about.svg" width="32" height="32" alt="" /><span>about me</span></a></li><li><a href="photos.html"><img class="desktop-icon" src="assets/icons/camera.svg" width="32" height="32" alt="" /><span>photos</span></a></li><li><a href="posts.html"><img class="desktop-icon" src="assets/icons/folder.svg" width="32" height="32" alt="" /><span>posts</span></a></li><li><a href="uses.html"><img class="desktop-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" /><span>things i use</span></a></li><li><a href="projects.html"><img class="desktop-icon" src="assets/icons/code.svg" width="32" height="32" alt="" /><span>projects</span></a></li><li><a href="links.html"><img class="desktop-icon" src="assets/icons/globe.svg" width="32" height="32" alt="" /><span>links</span></a></li><li><a href="cv.html"><img class="desktop-icon" src="assets/icons/document.svg" width="32" height="32" alt="" /><span>CV</span></a></li></ul></nav>
+    </header>
+      <main id="main" class="desktop-workspace" tabindex="-1">
+        <section class="window hello-window">
+          <div class="window-titlebar"><span class="window-name"><img class="ui-icon" src="assets/icons/document.svg" width="32" height="32" alt="" /><span class="window-filename">hello.txt</span></span><div class="window-actions"><button class="window-button js-only" type="button" data-window-toggle="hello-content" aria-controls="hello-content" aria-expanded="true" aria-label="Minimize hello.txt"><span aria-hidden="true">_</span></button><a class="window-button" href="about.html" aria-label="Open hello.txt"><span class="expand-icon" aria-hidden="true"></span></a></div></div>
+          <div id="hello-content" class="hello-content">
+            <p class="eyebrow">hello, internet.</p>
+            <h1>i'm aron<span class="hello-period">.</span></h1>
+            <p class="intro-location">Kerala roots. Linz days.</p>
+            <p>i take pictures, get a little too invested in films, cook things, and occasionally build something useful.</p>
+            <p>this is a home for the things i like. have a look around.</p>
+            <a class="hello-profile" href="about.html"><img src="assets/photos/aron-about-white-wall.jpg" width="1200" height="1200" alt="" /><span><small>that's me.</small><span>a little more about me</span></span></a>
+            <div class="hello-bottom"><span>he / him</span><span class="small-flower" aria-hidden="true">✳</span><span>glad you're here.</span></div>
           </div>
         </section>
-        <footer class="footer">
-          <p class="micro-note">minimal by design. 1mb club mindset.</p>
-          <p class="micro-note">
-            inspired by
-            <a href="https://thorlaksson.com/" target="_blank" rel="noreferrer"
-              >kristófer reykjalín</a
-            >
-          </p>
-          <p>
-            <a
-              href="https://buymeacoffee.com/aronpanicker"
-              target="_blank"
-              rel="noreferrer"
-              >donate</a
-            >
-            | <a href="privacy.html">privacy</a> | <a href="now.html">now</a>
-          </p>
-        </footer>
+        <section class="window photo-window" data-gallery>
+          <div class="window-titlebar"><span class="window-name"><img class="ui-icon" src="assets/icons/camera.svg" width="32" height="32" alt="" /><span class="window-filename">a few frames</span></span><div class="window-actions"><button class="window-button js-only" type="button" data-window-toggle="photo-content" aria-controls="photo-content" aria-expanded="true" aria-label="Minimize a few frames"><span aria-hidden="true">_</span></button><a class="window-button" href="photos.html" aria-label="Open a few frames"><span class="expand-icon" aria-hidden="true"></span></a></div></div>
+          <div id="photo-content">
+            <div class="window-toolbar"><span>my pictures / selected frames</span><a href="photos.html">contact sheet</a></div>
+            <figure class="photo-stage">
+              <img data-main-photo src="assets/photos/film/gold-200-20-small.jpg" width="800" height="535" alt="A fountain and flower-covered balconies in Hallstatt’s market square" fetchpriority="high" />
+              <figcaption aria-live="polite" aria-atomic="true"><span data-photo-caption>Hallstatt</span><span data-photo-count>1 / 6</span></figcaption>
+            </figure>
+            <div class="photo-strip" aria-label="Choose a photograph"><a class="photo-choice is-selected" aria-current="true" href="assets/photos/film/gold-200-20.jpg" data-display-src="assets/photos/film/gold-200-20-small.jpg" data-photo-choice data-caption="Hallstatt" data-detail="35mm · Kodak Gold 200" data-alt="A fountain and flower-covered balconies in Hallstatt’s market square" aria-label="View Hallstatt"><img src="assets/photos/film/gold-200-20-small.jpg" width="800" height="535" alt="" /></a><a class="photo-choice" href="assets/photos/waves.jpg" data-photo-choice data-caption="Waves" data-detail="Canon EOS 1300D" data-alt="A calm blue sea beneath streaks of cloud" aria-label="View Waves"><img src="assets/photos/waves.jpg" width="600" height="400" alt="" /></a><a class="photo-choice" href="assets/photos/film/gold-200-13.jpg" data-display-src="assets/photos/film/gold-200-13-small.jpg" data-photo-choice data-caption="A full house" data-detail="35mm · Kodak Gold 200" data-alt="Crowded tables, garlands, and hanging lights inside an Oktoberfest beer tent" aria-label="View A full house"><img src="assets/photos/film/gold-200-13-small.jpg" width="800" height="535" alt="" /></a><a class="photo-choice" href="assets/photos/palma-street.jpg" data-photo-choice data-caption="Streets of Palma" data-detail="Palma, 2025 · Canon EOS 1300D" data-alt="Warm yellow buildings and balconies along a narrow street in Palma" aria-label="View Streets of Palma"><img src="assets/photos/palma-street.jpg" width="480" height="719" alt="" /></a><a class="photo-choice" href="assets/photos/film/gold-200-28.jpg" data-display-src="assets/photos/film/gold-200-28-small.jpg" data-photo-choice data-caption="Vienna" data-detail="35mm · Kodak Gold 200" data-alt="The green dome and carved stone column of Karlskirche against a blue sky" aria-label="View Vienna"><img src="assets/photos/film/gold-200-28-small.jpg" width="535" height="800" alt="" /></a><a class="photo-choice" href="assets/photos/dreamland.jpg" data-photo-choice data-caption="Dreamland" data-detail="Linz · iPhone 15" data-alt="A yellow Dreamland fairground facade and flags against a deep blue sky in Linz" aria-label="View Dreamland"><img src="assets/photos/dreamland.jpg" width="480" height="640" alt="" /></a></div>
+            <div class="window-status"><span data-photo-detail>35mm · Kodak Gold 200</span><span>photos by me</span></div>
+          </div>
+        </section>
+        <aside class="sticky-note">
+          <p class="note-label">a note to self</p>
+          <h2>make time<br />for the good<br /><em>little things.</em></h2>
+          <p>film in the camera.<br />something on the stove.<br />a book for the train.</p>
+          <a href="now.html">what i'm up to lately</a>
+          <span class="note-star" aria-hidden="true">✳</span>
+        </aside>
+        <section class="window film-window">
+          <div class="window-titlebar"><span class="window-name"><img class="ui-icon" src="assets/icons/film.svg" width="32" height="32" alt="" /><span class="window-filename">from the film notes</span></span><div class="window-actions"><button class="window-button js-only" type="button" data-window-toggle="film-content" aria-controls="film-content" aria-expanded="true" aria-label="Minimize from the film notes"><span aria-hidden="true">_</span></button><a class="window-button" href="movie-perfect-days.html" aria-label="Open from the film notes"><span class="expand-icon" aria-hidden="true"></span></a></div></div>
+          <div id="film-content" class="film-content">
+            <a class="film-screen" href="movie-perfect-days.html"><span class="film-kicker">Wim Wenders · 2023</span><span class="film-title">Perfect<br /><em>Days.</em></span><span class="film-screen-note">a film i'd revisit.</span></a>
+            <p>the stillness, the routines, the quiet contentment of life.</p>
+            <a class="text-link" href="movie-perfect-days.html">read my note</a>
+          </div>
+        </section>
+        <section class="window keepsakes-window">
+          <div class="window-titlebar"><span class="window-name"><img class="ui-icon" src="assets/icons/folder.svg" width="32" height="32" alt="" /><span class="window-filename">things worth keeping</span></span><div class="window-actions"><a class="window-button" href="posts.html" aria-label="Open things worth keeping"><span class="expand-icon" aria-hidden="true"></span></a></div></div>
+          <div class="keepsakes-content">
+            <p class="eyebrow">a few open tabs</p>
+            <a class="keepsake" href="blog-travel-oktoberfest.html"><img class="ui-icon" src="assets/icons/globe.svg" width="32" height="32" alt="" /><span><small>travel notes</small><strong>opening day at Oktoberfest</strong></span><span class="file-extension">.txt</span></a>
+            <a class="keepsake" href="blog-travel-mallorca.html"><img class="ui-icon" src="assets/icons/globe.svg" width="32" height="32" alt="" /><span><small>travel notes</small><strong>a quieter side of Mallorca</strong></span><span class="file-extension">.txt</span></a>
+            <a class="keepsake" href="recipe-chicken-biriyani.html"><img class="ui-icon" src="assets/icons/food.svg" width="32" height="32" alt="" /><span><small>from my kitchen</small><strong>chicken biriyani</strong></span><span class="file-extension">.txt</span></a>
+            <a class="keepsake" href="book-ready-player-one.html"><img class="ui-icon" src="assets/icons/book.svg" width="32" height="32" alt="" /><span><small>on the bookshelf</small><strong>Ready Player One</strong></span><span class="file-extension">.txt</span></a>
+            <a class="text-link" href="posts.html">browse all posts</a>
+          </div>
+          <div class="window-status"><span>films, books, food &amp; little detours</span></div>
+        </section>
+        <div class="desktop-side-notes">
+          <section class="work-note">
+            <p class="eyebrow">in another window</p>
+            <h2>work &amp; study</h2>
+            <p>studying AI at JKU. working with flight simulators, workflow automation, and AI tools in Austria.</p>
+            <a href="projects.html">things i'm building</a>
+          </section>
+          <nav class="elsewhere" aria-label="Find me elsewhere"><span>also around here</span><a href="https://vsco.co/aronpanicker/gallery" target="_blank" rel="noreferrer">VSCO</a><a href="https://bsky.app/profile/aaaaaaron.bsky.social" target="_blank" rel="noreferrer">Bluesky</a><a href="https://github.com/panickeraron" target="_blank" rel="noreferrer">GitHub</a><a href="mailto:panickeraron1@gmail.com">email</a></nav>
+        </div>
+        <p class="desktop-footnote">somewhere between a photo album, a notebook, and an open tab.</p>
       </main>
+      <footer class="taskbar">
+      <details class="start-menu">
+        <summary><span class="start-flower" aria-hidden="true">✳</span> start</summary>
+        <div class="start-panel">
+          <p class="start-name">aron panicker<span>make yourself at home.</span></p>
+          <nav aria-label="start menu">
+            <a href="index.html"><img class="ui-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" />desktop</a>
+            <a href="about.html"><img class="ui-icon" src="assets/icons/about.svg" width="32" height="32" alt="" />about me</a>
+            <a href="now.html"><img class="ui-icon" src="assets/icons/document.svg" width="32" height="32" alt="" />what i'm up to</a>
+            <a href="cv.html"><img class="ui-icon" src="assets/icons/document.svg" width="32" height="32" alt="" />CV</a>
+            <a href="mailto:panickeraron1@gmail.com"><img class="ui-icon" src="assets/icons/mail.svg" width="32" height="32" alt="" />say hello</a>
+          </nav>
+          <div class="start-bottom"><a href="privacy.html">privacy</a><a href="https://buymeacoffee.com/aronpanicker" target="_blank" rel="noreferrer">buy me a coffee</a></div>
+        </div>
+      </details>
+      <nav class="task-tabs" aria-label="open a page"><a class="task-tab selected" href="index.html" aria-current="page"><img class="ui-icon" src="assets/icons/monitor.svg" width="32" height="32" alt="" /><span>desktop</span></a><a class="task-tab" href="photos.html"><img class="ui-icon" src="assets/icons/camera.svg" width="32" height="32" alt="" /><span>photos</span></a><a class="task-tab" href="posts.html"><img class="ui-icon" src="assets/icons/folder.svg" width="32" height="32" alt="" /><span>posts</span></a></nav>
+      <span class="taskbar-message">a little corner of the internet.</span>
+      <div class="system-tray"><span class="tray-place">Linz, AT</span><time class="js-only" data-linz-clock aria-label="Current time in Linz"></time></div>
+    </footer>
     </div>
   </body>
 </html>
